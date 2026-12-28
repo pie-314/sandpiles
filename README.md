@@ -14,3 +14,5 @@ The end goal is to make a fully functional GUI lab, which is cpable of doing mos
 2 1 2   1 1 1
 
 Then fractal patterns
+
+![5 x 5 matrix](5*5matrix.png)
